@@ -94,10 +94,11 @@ Thesis: Remote sensing wild rice
 
 - GIS Student Organization Co-President
 - Geography Department Education and Policy Committee Member
+- UMN Earth Student Research Symposium Committee Member
 
 ---
 
 ## Certifications
 
-- Remote Drone Pilot — Federal Aviation Administration, [In Review]
+- Remote Drone Pilot — Federal Aviation Administration, [2026]
 - SAWW (Chainsaw Safety) Level 2 — Forest Safety Instruction LLC, [2025]

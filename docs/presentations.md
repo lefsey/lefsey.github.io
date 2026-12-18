@@ -12,8 +12,4 @@ hide:
 
 ![](../assets/images/BeaverCON Poster.png)
 
-## Thesis
-
-1. Caitlin McWilliams (2025). *Beaver Management Conflicts on the North Shore*. Environmental Studies thesis. Carleton College.
-
 ---
