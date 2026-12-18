@@ -57,7 +57,7 @@ As part of an intermediate data science class project, I determined which DNR ma
 
 As part of class group project, I helped the University of MN Facilities team build a Google Street Maps-like viewer for the inside of a couple of their buildings.
 
-[View Project →](https://arcg.is/OKbjX0){ .md-button target="_blank"}
+[View Map Image →](../assets/images/indoorimagery.png){ .md-button target="_blank"}
 </div>
 
 </div>
