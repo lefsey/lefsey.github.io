@@ -4,10 +4,9 @@ hide:
   - navigation
 ---
 
-<div class="hero-banner">
-  <img src="assets/images/hero-banner.jpg" alt="" class="hero-banner__img">
-  <div class="hero-banner__scrim"></div>
-  <div class="hero-banner__text">
+<div class="hero-split">
+  <img src="assets/images/hero-banner.jpg" alt="Caitlin McWilliams" class="hero-split__img">
+  <div class="hero-split__text">
     <h1>Caitlin McWilliams</h1>
     <p><strong>Research Assistant</strong></p>
     <p><em>Using GIS to aid restoration projects</em></p>
