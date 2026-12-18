@@ -1,51 +1,52 @@
 .md-typeset .hero {
   position: relative;
   overflow: hidden;
-  text-align: center;
-  padding: 2.5rem 1.5rem;
-  min-height: 260px;
   border-radius: 8px;
+  min-height: 280px;
+  padding: 2.5rem 1.5rem;
   display: flex;
-  flex-direction: column;
-  justify-content: center;
   align-items: center;
-  gap: 0.5rem;
-
-  /* Edge-to-edge photo + dark scrim (overrides any earlier gray background) */
-  background:
-    linear-gradient(rgba(15, 23, 42, 0.45), rgba(15, 23, 42, 0.65)),
-    url("assets/images/profile.png") center / cover no-repeat;
-  background-color: transparent;
+  justify-content: center;
+  text-align: center;
+  background: #1e293b;
 }
 
-[data-md-color-scheme="slate"] .md-typeset .hero {
-  background:
-    linear-gradient(rgba(2, 6, 23, 0.55), rgba(2, 6, 23, 0.75)),
-    url("assets/images/profile.png") center / cover no-repeat;
-  background-color: transparent;
+.md-typeset .hero .hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 35% 55%;
+  z-index: 0;
 }
 
-.md-typeset .hero h1,
-.md-typeset .hero p,
-.md-typeset .hero a {
-  position: relative;
+/* Dark scrim so the text pops over the photo */
+.md-typeset .hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(15, 23, 42, 0.45), rgba(15, 23, 42, 0.72));
   z-index: 1;
-  color: #ffffff;
 }
 
-.md-typeset .hero h1,
-.md-typeset .hero p {
-  margin: 0;
+.md-typeset .hero .hero-content {
+  position: relative;
+  z-index: 2;
+  color: #ffffff;
   background: rgba(15, 23, 42, 0.55);
   backdrop-filter: blur(4px);
-  padding: 0.35rem 0.9rem;
-  border-radius: 6px;
-  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.55);
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
 }
 
-.md-typeset .hero p {
-  font-size: 0.95rem;
-  background: rgba(15, 23, 42, 0.45);
+.md-typeset .hero .hero-content h1,
+.md-typeset .hero .hero-content p,
+.md-typeset .hero .hero-content strong,
+.md-typeset .hero .hero-content em {
+  color: #ffffff;
+  margin: 0.2rem 0;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.55);
 }
 
 .hero + hr {
