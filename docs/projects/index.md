@@ -6,7 +6,7 @@ hide:
 
 # Projects
 
-These projects span a variety of tools, but align in their goal to help the group I worked with get a better idea of surrounding phenomena and implement management change, often in the context of the natural environment.
+These projects span a variety of tools, but align in their goal to help the group I worked with get a better idea of surrounding environment and implement management change.
 
 <div class="grid" markdown>
 
