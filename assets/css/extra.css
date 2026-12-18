@@ -45,8 +45,8 @@
 .md-typeset .hero-banner__overlay h1,
 .md-typeset .hero-banner__overlay p {
   display: inline-block;
-  color: #0f172a;
-  background: rgba(255, 255, 255, 0.45);
+  color: #ffffff;
+  background: rgba(15, 23, 42, 0.25);
   padding: 0.25rem 0.65rem;
   border-radius: 6px;
   margin: 0.2rem 0;
