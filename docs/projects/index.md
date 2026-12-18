@@ -6,6 +6,8 @@ hide:
 
 # Projects
 
+These projects span a variety of tools, but align in their goal to help the group I worked with get a better idea of surrounding phenomena and implement management change, often in the context of the natural environment.
+
 <div class="grid" markdown>
 
 <div class="project-card" markdown>
@@ -44,6 +46,16 @@ To determine the difference between the aquatic plant stands mapped by the DNR i
 **DNR Management Units with Impaired Streams**
 
 As part of an intermediate data science class project, I determined which DNR management units intersected with DNR-rated impaired streams.
+
+[View Project →](https://arcg.is/OKbjX0){ .md-button target="_blank"}
+</div>
+
+<div class="project-card" markdown>
+![](../assets/images/indoorimagery.png)
+
+**360 Indoor Imagery Viewer**
+
+As part of class group project, I helped the University of MN Facilities team build a Google Street Maps-like viewer for the inside of a couple of their buildings.
 
 [View Project →](https://arcg.is/OKbjX0){ .md-button target="_blank"}
 </div>
