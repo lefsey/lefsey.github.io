@@ -1,4 +1,4 @@
-.md-typeset .hero {
+.md-typeset .hero-banner {
   position: relative;
   overflow: hidden;
   border-radius: 8px;
@@ -8,10 +8,9 @@
   align-items: center;
   justify-content: center;
   text-align: center;
-  background: #1e293b;
 }
 
-.md-typeset .hero .hero-bg {
+.md-typeset .hero-banner__img {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -21,36 +20,29 @@
   z-index: 0;
 }
 
-/* Dark scrim so the text pops over the photo */
-.md-typeset .hero::after {
-  content: "";
+.md-typeset .hero-banner__scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(rgba(15, 23, 42, 0.45), rgba(15, 23, 42, 0.72));
+  background: rgba(15, 23, 42, 0.55);
   z-index: 1;
 }
 
-.md-typeset .hero .hero-content {
+.md-typeset .hero-banner__text {
   position: relative;
   z-index: 2;
   color: #ffffff;
-  background: rgba(15, 23, 42, 0.55);
-  backdrop-filter: blur(4px);
-  padding: 1rem 1.5rem;
-  border-radius: 8px;
 }
 
-.md-typeset .hero .hero-content h1,
-.md-typeset .hero .hero-content p,
-.md-typeset .hero .hero-content strong,
-.md-typeset .hero .hero-content em {
+.md-typeset .hero-banner__text h1,
+.md-typeset .hero-banner__text p,
+.md-typeset .hero-banner__text strong,
+.md-typeset .hero-banner__text em {
   color: #ffffff;
-  margin: 0.2rem 0;
-  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.55);
-}
-
-.hero + hr {
-  margin-top: 0.5rem;
+  background: none;
+  backdrop-filter: none;
+  padding: 0;
+  margin: 0.25rem 0;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.75);
 }
 
 /* About Me section on the Home page */
