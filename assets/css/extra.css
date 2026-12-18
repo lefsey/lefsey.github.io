@@ -1,6 +1,4 @@
-/* Profile photo on the Home page */
-/* Hero section on the Home page: full-bleed landscape photo with text overlay */
-.hero {
+.md-typeset .hero {
   position: relative;
   overflow: hidden;
   text-align: center;
@@ -11,43 +9,43 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  gap: 0.5rem;
 
-  /* Landscape background photo + dark scrim for contrast */
-  background-image:
-    linear-gradient(rgba(15, 23, 42, 0.55), rgba(15, 23, 42, 0.65)),
-    url("../assets/images/hero-banner.jpg");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  color: #ffffff;
+  /* Edge-to-edge photo + dark scrim (overrides any earlier gray background) */
+  background:
+    linear-gradient(rgba(15, 23, 42, 0.45), rgba(15, 23, 42, 0.65)),
+    url("assets/images/profile.png") center / cover no-repeat;
+  background-color: transparent;
 }
 
-[data-md-color-scheme="slate"] .hero {
-  background-image:
-    linear-gradient(rgba(2, 6, 23, 0.62), rgba(2, 6, 23, 0.72)),
-    url("../assets/images/hero-banner.jpg");
+[data-md-color-scheme="slate"] .md-typeset .hero {
+  background:
+    linear-gradient(rgba(2, 6, 23, 0.55), rgba(2, 6, 23, 0.75)),
+    url("assets/images/profile.png") center / cover no-repeat;
+  background-color: transparent;
 }
 
-/* Keep hero text above the overlay */
-.hero > * {
+.md-typeset .hero h1,
+.md-typeset .hero p,
+.md-typeset .hero a {
   position: relative;
   z-index: 1;
-}
-
-.hero h1,
-.hero p,
-.hero a {
   color: #ffffff;
 }
 
-.hero h1 {
-  margin-top: 0.25rem;
-  margin-bottom: 0.25rem;
+.md-typeset .hero h1,
+.md-typeset .hero p {
+  margin: 0;
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(4px);
+  padding: 0.35rem 0.9rem;
+  border-radius: 6px;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.55);
 }
 
-.hero p {
-  margin-top: 0;
-  margin-bottom: 0.25rem;
+.md-typeset .hero p {
+  font-size: 0.95rem;
+  background: rgba(15, 23, 42, 0.45);
 }
 
 .hero + hr {
@@ -55,61 +53,33 @@
 }
 
 /* About Me section on the Home page */
-
 .about-section {
-
-display: flex;
-
-gap: 2rem;
-
-align-items: center;
-
+  display: flex;
+  gap: 2rem;
+  align-items: center;
 }
-
-
 
 .about-text {
-
-flex: 1;
-
+  flex: 1;
 }
-
-
 
 .about-image {
-
-flex: 0 0 auto;
-
+  flex: 0 0 auto;
 }
-
-
 
 .about-image img {
-
-width: 225px;
-
-border-radius: 8px;
-
-display: block;
-
+  width: 225px;
+  border-radius: 8px;
+  display: block;
 }
-
-
 
 @media (max-width: 600px) {
-
-.about-section {
-
-flex-direction: column;
-
-}
-
-.about-image img {
-
-width: 100%;
-
-}
-
+  .about-section {
+    flex-direction: column;
+  }
+  .about-image img {
+    width: 100%;
+  }
 }
 
 /* Timeline on the Experience page */
