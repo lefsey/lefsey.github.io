@@ -5,7 +5,7 @@ hide:
 ---
 
 <div class="hero">
-  <img src="assets/images/profile.png" alt="Caitlin McWilliams" class="profile-photo">
+  <img src="assets/images/hero-banner.jpg" alt="Caitlin McWilliams" class="profile-photo">
   <h1>Caitlin McWilliams</h1>
   <p><strong>Research Assistant</strong></p>
   <p><em>Using GIS to aid restoration projects</em></p>
@@ -36,7 +36,7 @@ hide:
 
 ---
 
-## Skills
+## Technical Skills
 
 <div class="grid cards" markdown>
 

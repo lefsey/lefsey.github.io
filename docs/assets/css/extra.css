@@ -54,6 +54,64 @@
   margin-top: 0.5rem;
 }
 
+/* About Me section on the Home page */
+
+.about-section {
+
+display: flex;
+
+gap: 2rem;
+
+align-items: center;
+
+}
+
+
+
+.about-text {
+
+flex: 1;
+
+}
+
+
+
+.about-image {
+
+flex: 0 0 auto;
+
+}
+
+
+
+.about-image img {
+
+width: 225px;
+
+border-radius: 8px;
+
+display: block;
+
+}
+
+
+
+@media (max-width: 600px) {
+
+.about-section {
+
+flex-direction: column;
+
+}
+
+.about-image img {
+
+width: 100%;
+
+}
+
+}
+
 /* Timeline on the Experience page */
 .timeline {
   padding-left: 1.75rem;
